@@ -1,0 +1,4 @@
+node_modules/
+npm-cache/
+npm-cache-offline/
+*.tgz
